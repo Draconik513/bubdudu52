@@ -15,7 +15,7 @@ const GiftWrapper = () => {
   // Check if countdown is finished (August 10, 2025)
   useEffect(() => {
     const checkCountdown = () => {
-      const targetDate = new Date("2026-06-09T00:00:00");
+      const targetDate = new Date("2026-06-20T00:00:00");
       const now = new Date();
       if (now >= targetDate) {
         setCountdownFinished(true);

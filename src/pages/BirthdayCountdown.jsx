@@ -14,7 +14,7 @@ const BirthdayCountdown = ({ isIOS }) => {
   const [replyMessage, setReplyMessage] = useState("");
   const navigate = useNavigate();
 
-  const targetDate = new Date("2026-06-09T00:00:00");
+  const targetDate = new Date("2026-06-20T00:00:00");
 
   useEffect(() => {
     const timer = setInterval(() => {
@@ -63,7 +63,7 @@ const BirthdayCountdown = ({ isIOS }) => {
       >
         <h1 className="text-4xl md:text-5xl font-bold text-pink-600 mb-8">
           The Birthday of{" "}
-          <span className="text-purple-600">anisanrzzh</span>
+          <span className="text-purple-600">ica bawel</span>
         </h1>
 
         <div className="mb-8">
