@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useNavigate } from "react-router-dom";
-import VidioCount from "../assets/videos/birthday-wish.mp4";
+import countdownImg from "../assets/images/countdown.jpg";
 
 const BirthdayCountdown = ({ isIOS }) => {
   const [timeLeft, setTimeLeft] = useState({
@@ -63,22 +63,15 @@ const BirthdayCountdown = ({ isIOS }) => {
       >
         <h1 className="text-4xl md:text-5xl font-bold text-pink-600 mb-8">
           The Birthday of{" "}
-          <span className="text-purple-600">Dimaz Veno Djuniartha</span>
+          <span className="text-purple-600">anisanrzzh</span>
         </h1>
 
         <div className="mb-8">
-                  <video
-                    autoPlay
-                    loop
-                    muted
-                    playsInline
-                    webkit-playsinline="true"
-                    x-webkit-airplay="allow"
-                    className="w-full max-w-md mx-auto rounded-lg shadow-xl"
-                    style={{ transform: "translateZ(0)" }}
-                  >
-                    <source src={VidioCount} type="video/mp4" />
-                  </video>
+          <img
+            src={countdownImg}
+            alt="countdown"
+            className="w-full max-w-md mx-auto rounded-lg shadow-xl"
+          />
         </div>
 
         <div className="mb-12">
@@ -109,7 +102,7 @@ const BirthdayCountdown = ({ isIOS }) => {
 
         <div className="bg-white p-6 rounded-xl shadow-lg mb-8 border border-pink-100">
           <h3 className="text-xl font-semibold text-purple-600 mb-2">
-            09 Juni 2026
+            20 juni 2026
           </h3>
           <p className="text-pink-600">
              Tanggal dimana senyumanmu akan menerangi hariku🥹

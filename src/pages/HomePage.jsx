@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { useNavigate } from "react-router-dom";
 import ConfettiBackground from "../components/ConfettiBackground";
 import FloatingHearts from "../components/FloatingHearts";
-import heartVideo from "../assets/videos/heart-animation.mp4";
+import homeImg from "../assets/images/home.jpg";
 
 const HomePage = ({ isIOS }) => {
   const navigate = useNavigate();
@@ -21,7 +21,7 @@ const HomePage = ({ isIOS }) => {
         >
           <p className="text-lg text-pink-600 pt-4">Untuk yang tersayang</p>
           <h1 className="text-4xl font-extrabold bg-gradient-to-r from-pink-600 via-pink-400 to-purple-500 text-transparent bg-clip-text drop-shadow-md">
-            Dimaz Veno Djuniartha
+            anisanrzzh
           </h1>
         </motion.div>
 
@@ -37,16 +37,10 @@ const HomePage = ({ isIOS }) => {
           className="mb-8"
         >
           <div className="w-64 h-64 mx-auto rounded-full border-4 border-pink-300 shadow-lg overflow-hidden">
-            <video
-              src={heartVideo}
-              autoPlay
-              loop
-              muted
-              playsInline
-              webkit-playsinline="true"
-              x-webkit-airplay="allow"
+            <img
+              src={homeImg}
+              alt="home"
               className="w-full h-full object-cover"
-              style={{ transform: "translateZ(0)" }}
             />
           </div>
         </motion.div>
@@ -60,7 +54,7 @@ const HomePage = ({ isIOS }) => {
           <h2 className="text-3xl font-bold text-pink-600">
             Selamat Ulang Tahun Sayang!
           </h2>
-          <p className="text-xl text-pink-600">🎉 09 Juni 2003 🎉</p>
+          <p className="text-xl text-pink-600">🎉 20 juni 2026 🎉</p>
 
           <div className="mt-8 p-4 bg-white/80 backdrop-blur-sm rounded-lg max-w-md mx-auto border border-pink-200">
             <p className="text-pink-800 italic">
@@ -68,7 +62,7 @@ const HomePage = ({ isIOS }) => {
               mengucapkan... Terima kasih telah menjadi cahaya dalam hidupku.
               Setiap detik bersamamu adalah anugerah."
             </p>
-            <p className="mt-4 text-right text-pink-600 font-medium">- Aulia</p>
+            <p className="mt-4 text-right text-pink-600 font-medium">- Ahmad</p>
           </div>
         </motion.div>
 
